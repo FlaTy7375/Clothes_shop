@@ -1,0 +1,44 @@
+.card {
+  text-decoration: none;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.imageWrapper {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #f8f8f8;
+  margin-bottom: 20px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.info {
+  text-align: center;
+}
+
+.productName {
+  font-size: 18px;
+  font-weight: 400;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 16px;
+  color: #666666;
+}

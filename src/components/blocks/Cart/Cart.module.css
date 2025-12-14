@@ -1,0 +1,287 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 20px 100px;
+  min-height: calc(100vh - 300px);
+}
+
+.loading {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 18px;
+  color: #666666;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 42px;
+  font-weight: 400;
+  margin-bottom: 40px;
+  color: #000000;
+}
+
+.empty {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.emptyTitle {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  color: #000000;
+}
+
+.emptyText {
+  font-size: 18px;
+  color: #666666;
+  margin-bottom: 32px;
+}
+
+.emptyButton {
+  display: inline-block;
+  padding: 16px 32px;
+  background: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.emptyButton:hover {
+  background: #333333;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 60px;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.item {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid #e5e5e5;
+  background: #ffffff;
+}
+
+.itemImage {
+  width: 120px;
+  height: 150px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.itemImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.itemName {
+  font-size: 18px;
+  font-weight: 400;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.itemName:hover {
+  color: #666666;
+}
+
+.itemDetails {
+  font-size: 14px;
+  color: #666666;
+}
+
+.itemPrice {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+  margin-top: auto;
+}
+
+.itemActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e5e5e5;
+  padding: 4px;
+}
+
+.quantityButton {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.quantityButton:hover {
+  background: #f8f8f8;
+}
+
+.quantity {
+  min-width: 32px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.removeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999999;
+  padding: 4px;
+  transition: color 0.2s ease;
+  margin-top: auto;
+}
+
+.removeButton:hover {
+  color: #000000;
+}
+
+.summary {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+  padding: 32px;
+  background: #f8f8f8;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.summaryTitle {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  color: #666666;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 500;
+  color: #000000;
+  padding-top: 8px;
+}
+
+.checkoutButton {
+  width: 100%;
+  padding: 18px;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 12px;
+}
+
+.checkoutButton:hover {
+  background: #333333;
+}
+
+.continueButton {
+  box-sizing: border-box;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  width: 100%;
+  padding: 18px;
+  background: #ffffff;
+  color: #000000;
+  border: 1px solid #e5e5e5;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.continueButton:hover {
+  background: #f8f8f8;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .summary {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 20px 80px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .item {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .itemImage {
+    width: 100%;
+    height: 200px;
+  }
+
+  .itemActions {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .summary {
+    padding: 24px;
+  }
+}

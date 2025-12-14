@@ -1,0 +1,396 @@
+.section {
+  padding: 40px 20px 80px;
+  min-height: calc(100vh - 80px);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.breadcrumbs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 40px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.breadcrumbs a {
+  color: #666666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs a:hover {
+  color: #000000;
+}
+
+.breadcrumbs span:last-child {
+  color: #000000;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.imageSection {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.mainImageContainer {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.mainImage {
+  aspect-ratio: 4 / 5;
+  background: #f8f8f8;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sliderButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+  z-index: 2;
+}
+
+.sliderButton:hover {
+  background: #ffffff;
+}
+
+.sliderButtonPrev {
+  left: 16px;
+}
+
+.sliderButtonNext {
+  right: 16px;
+}
+
+.sliderDots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+
+.sliderDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  padding: 0;
+}
+
+.sliderDotActive {
+  background: #ffffff;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.thumbnail {
+  width: 100px;
+  height: 125px;
+  border: 2px solid transparent;
+  background: #f8f8f8;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.thumbnail:hover {
+  border-color: #cccccc;
+}
+
+.thumbnailActive {
+  border-color: #000000;
+}
+
+.thumbnailImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 42px;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  flex: 1;
+}
+
+.favoriteButton {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #e0e0e0;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.favoriteButton:hover {
+  border-color: #000000;
+}
+
+.favoriteActive {
+  background: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 300;
+  color: #000000;
+}
+
+.description,
+.details {
+  padding-bottom: 32px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  color: #000000;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666666;
+}
+
+.detailsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.detailsList li {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666666;
+  padding-left: 20px;
+  position: relative;
+}
+
+.detailsList li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #000000;
+}
+
+.sizeSelector {
+  padding-bottom: 32px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sizes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sizeButton {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #e0e0e0;
+  background: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sizeButton:hover {
+  border-color: #000000;
+}
+
+.sizeButton.active {
+  background: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+.quantitySelector {
+  padding-bottom: 32px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.quantityButton {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #e0e0e0;
+  background: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantityButton:hover {
+  border-color: #000000;
+}
+
+.quantityValue {
+  font-size: 18px;
+  min-width: 30px;
+  text-align: center;
+}
+
+.addToCartButton {
+  width: 100%;
+  padding: 20px;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.addToCartButton:hover {
+  background: #333333;
+}
+
+.modalText {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666666;
+  margin-bottom: 24px;
+}
+
+.modalButton {
+  width: 100%;
+  padding: 16px;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modalButton:hover {
+  background: #333333;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .imageSection {
+    position: static;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 20px 20px 60px;
+  }
+
+  .breadcrumbs {
+    font-size: 12px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+
+  .sliderButton {
+    width: 40px;
+    height: 40px;
+  }
+
+  .sliderButtonPrev {
+    left: 8px;
+  }
+
+  .sliderButtonNext {
+    right: 8px;
+  }
+
+  .thumbnail {
+    width: 80px;
+    height: 100px;
+  }
+}

@@ -1,0 +1,386 @@
+.header {
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #0a0a0a;
+  text-decoration: none;
+  font-family: var(--font-heading), serif;
+}
+
+.nav {
+  display: flex;
+  gap: 3rem;
+}
+
+.navLink {
+  color: #0a0a0a;
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.navLink::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #0a0a0a;
+  transition: width 0.3s ease;
+}
+
+.navLink:hover {
+  color: #666;
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0a0a0a;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+  text-decoration: none;
+  position: relative;
+}
+
+.iconButton:hover {
+  color: #666;
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #000000;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+.searchOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.searchContainer {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 20px;
+}
+
+.searchModal {
+  background: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.searchHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  color: #000000;
+}
+
+.searchInput::placeholder {
+  color: #999999;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666666;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.closeButton:hover {
+  color: #000000;
+}
+
+.searchResults {
+  overflow-y: auto;
+  max-height: calc(80vh - 80px);
+  padding: 12px;
+}
+
+.noResults {
+  padding: 40px;
+  text-align: center;
+  color: #666666;
+  font-size: 16px;
+}
+
+.searchResultItem {
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.searchResultItem:hover {
+  background: #f8f8f8;
+}
+
+.searchResultImage {
+  width: 80px;
+  height: 100px;
+  object-fit: cover;
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.searchResultInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.searchResultName {
+  font-size: 16px;
+  color: #000000;
+  font-weight: 400;
+}
+
+.searchResultPrice {
+  font-size: 14px;
+  color: #666666;
+}
+
+.mobileMenuButton {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0a0a0a;
+  padding: 0.5rem;
+}
+
+.mobileMenuModal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileMenuHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.mobileMenuTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #0a0a0a;
+  font-family: var(--font-heading), serif;
+}
+
+.mobileCloseButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666666;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.mobileCloseButton:hover {
+  color: #000000;
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.mobileNavLink {
+  color: #0a0a0a;
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 1rem 1.5rem;
+  transition: background 0.2s ease;
+}
+
+.mobileNavLink:hover {
+  background: #f8f8f8;
+}
+
+.mobileMenuActions {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+}
+
+.mobileMenuAction {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  color: #0a0a0a;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+  position: relative;
+}
+
+.mobileMenuAction:hover {
+  background: #f8f8f8;
+}
+
+.actionBadge {
+  margin-left: auto;
+  background: #000000;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+.mobileOverlay {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .header {
+    padding: 1rem 1.5rem;
+  }
+
+  .logo {
+    font-size: 1.25rem;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .mobileOverlay {
+    display: block;
+    position: fixed;
+    top: 73px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 99;
+  }
+
+  .navLink {
+    font-size: 1.1rem;
+  }
+
+  .icons {
+    gap: 0.75rem;
+  }
+
+  .iconButton {
+    padding: 0.25rem;
+  }
+
+  .mobileMenuButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobileMenuModal {
+    max-width: 100%;
+  }
+
+  .searchOverlay {
+    padding-top: 20px;
+  }
+
+  .searchContainer {
+    margin: 0 10px;
+  }
+
+  .searchModal {
+    max-height: 90vh;
+  }
+}
